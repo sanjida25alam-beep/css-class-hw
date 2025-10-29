@@ -1,0 +1,126 @@
+.parent{
+    width: 1500px;
+    height: 100px;
+    background-color: black;
+    margin: auto;
+}
+
+img{
+    display: flex;
+    justify-content: right;
+    margin-left: 30px;
+}
+input{
+    width: 400px;
+    height: 40px;
+    margin-left: 850px;
+    margin-: auto;
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+nav{
+    border-bottom: 1px solid rgb(139, 123, 123);
+    padding: 20px 0;
+}
+nav ul{
+    list-style: none;
+    display:flex;
+    justify-content: center;
+    gap: 20px;
+}
+nav a{
+    text-decoration: none;
+    font-family: "Poppins", sans-serif;
+    border-bottom: 1px solid transparent;
+    transition:0.25s
+}
+nav li:hover >a{
+    color: red;
+    border-color: red;
+    font-weight: 600;
+}
+nav .submenu{
+    position: absolute;
+    display: block;
+   background-color: aliceblue;
+   width: 200px;
+   padding: 20px 15px;
+   border-top: 5px solid orangered;
+   margin-top: 50px;
+   opacity:0;
+   visibility: hidden;
+   transition: 0.25s;
+}
+nav li:hover .submenu{
+    opacity: 1;
+    margin-top: 0px;
+    visibility: visible;
+}
+nav li .submenu li:hover a{
+    margin-left: 15px;
+}
+nav .desmenu{
+    position: absolute;
+    display: block;
+    background-color: aliceblue;
+    width: 200px;
+    padding: 20px 15px;
+    border-top: 5px solid orangered;
+    margin-top: 50px;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.25;
+}
+nav li:hover .desmenu{
+    opacity: 1;
+    margin-top: 0px;
+    visibility: visible;
+}
+nav li .desmenu li:hover a{
+    margin-left: 15px;
+}
+nav .lapmenu{
+    position: absolute;
+    display: block;
+    background-color: aliceblue;
+    width: 200px;
+    padding: 20px 15px;
+    border-top: 5px solid orangered;
+    margin-top: 50px;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.25;
+}
+nav li:hover .lapmenu{
+    opacity: 1;
+    margin-top: 0px;
+    visibility: visible;
+}
+nav li .lapmenu li:hover a{
+    margin-left: 15px;
+}
+nav .pomenu{
+    position: absolute;
+    display: block;
+    background-color: aliceblue;
+    width: 200px;
+    padding: 20px 15px;
+    border-top: 5px solid orangered;
+    margin-top: 50px;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.25;
+}
+nav li:hover .pomenu{
+    opacity: 1;
+    margin-top: 0px;
+    visibility: visible;
+}
+nav li .pomenu li:hover a{
+    margin-left: 15px;
+}
+
+   
+
